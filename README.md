@@ -25,8 +25,8 @@ Founder of [Exacta](https://www.exactatransformaciondigital.com), a digital tran
 | Product | What it does |
 |---|---|
 | **[RestoUp](https://restoup.com.ar)** | Generates a restaurant website with bookings and an AI agent in under an hour. Running a 10-restaurant pilot. |
-| **ClinicUp** | Scheduling platform for clinics with an AI agent that handles bookings and WhatsApp reminders. In production. |
-| **CuotaAlDía** | Membership-fee management PWA, born from a sports club's real need to track and collect monthly fees. |
+| **[ClinicUp](https://www.clinicup.com.ar)** | Scheduling platform for clinics with an AI agent that handles bookings and WhatsApp reminders. In production. |
+| **[CuotaAlDía](https://www.cuotaaldia.com.ar)** | Membership-fee management PWA, born from a sports club's real need to track and collect monthly fees. |
 
 ## 📈 Selected results from client work
 
@@ -50,5 +50,3 @@ Licentiate in Literature (UNCuyo) · Full Stack Java (Egg) · Front-end and Web 
 ---
 
 💬 Open to conversations about AI implementation projects and roles.
-
-
